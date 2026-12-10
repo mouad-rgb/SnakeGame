@@ -1,4 +1,4 @@
-package tp5_snakeGame;
+package snakeGame;
 
 public enum Direction {
 	
